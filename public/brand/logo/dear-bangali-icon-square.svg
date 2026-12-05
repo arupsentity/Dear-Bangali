@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Dear Bangali"><title>Dear Bangali</title><defs><radialGradient id="bgG1" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#511E2A"/><stop offset="1" stop-color="#38151F"/></radialGradient></defs><rect width="512" height="512" fill="url(#bgG1)"/><circle cx="256" cy="256" r="232" fill="none" stroke="#C6A15B" stroke-width="4"/><circle cx="256" cy="256" r="220" fill="none" stroke="#C6A15B" stroke-width="1.6" opacity=".7"/><g transform="translate(256 262) scale(0.94) translate(-256 -222)"><defs><clipPath id="e1a"><path d="M226,296 C204,250 132,236 92,282 C128,318 192,322 226,296 Z"/></clipPath><clipPath id="e1b"><path d="M256,124 C281,152 281,192 256,222 C231,192 231,152 256,124 Z"/></clipPath></defs>
+    <g>
+    <path d="M232,246 C202,196 122,186 64,232 C120,200 196,208 224,252 Z" fill="#C6A15B"/>
+    <path d="M226,296 C204,250 132,236 92,282 C128,318 192,322 226,296 Z" fill="#F5EBDD"/>
+    <g clip-path="url(#e1a)">
+      <circle cx="164" cy="279" r="27" fill="#282322"/>
+      <circle cx="164" cy="279" r="14" fill="none" stroke="#C6A15B" stroke-width="3.2"/>
+      <circle cx="173" cy="270" r="5" fill="#F5EBDD"/>
+    </g>
+    <path d="M226,296 C204,250 132,236 92,282 C128,318 192,322 226,296 Z" fill="none" stroke="#C6A15B" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M226,296 C204,250 132,236 92,282" fill="none" stroke="#C6A15B" stroke-width="11" stroke-linecap="butt"/>
+    <path d="M99,287 C78,283 62,270 46,244 C68,262 84,270 101,273 Z" fill="#C6A15B"/>
+    <path d="M221,291 C230,298 237,305 242,317 C231,310 224,305 216,300 Z" fill="#C6A15B"/></g><g transform="translate(512 0) scale(-1 1)">
+    <path d="M232,246 C202,196 122,186 64,232 C120,200 196,208 224,252 Z" fill="#C6A15B"/>
+    <path d="M226,296 C204,250 132,236 92,282 C128,318 192,322 226,296 Z" fill="#F5EBDD"/>
+    <g clip-path="url(#e1a)">
+      <circle cx="164" cy="279" r="27" fill="#282322"/>
+      <circle cx="164" cy="279" r="14" fill="none" stroke="#C6A15B" stroke-width="3.2"/>
+      <circle cx="173" cy="270" r="5" fill="#F5EBDD"/>
+    </g>
+    <path d="M226,296 C204,250 132,236 92,282 C128,318 192,322 226,296 Z" fill="none" stroke="#C6A15B" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M226,296 C204,250 132,236 92,282" fill="none" stroke="#C6A15B" stroke-width="11" stroke-linecap="butt"/>
+    <path d="M99,287 C78,283 62,270 46,244 C68,262 84,270 101,273 Z" fill="#C6A15B"/>
+    <path d="M221,291 C230,298 237,305 242,317 C231,310 224,305 216,300 Z" fill="#C6A15B"/></g>
+    <path d="M256,124 C281,152 281,192 256,222 C231,192 231,152 256,124 Z" fill="#F5EBDD"/>
+    <g clip-path="url(#e1b)"><circle cx="256" cy="176" r="15" fill="#282322"/><circle cx="260" cy="170" r="3.6" fill="#F5EBDD"/></g>
+    <path d="M256,124 C281,152 281,192 256,222 C231,192 231,152 256,124 Z" fill="none" stroke="#C6A15B" stroke-width="6.5" stroke-linejoin="round"/></g></svg>
