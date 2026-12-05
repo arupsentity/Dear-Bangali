@@ -1,7 +1,7 @@
 const rawSiteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").trim();
 const normalizedSiteUrl = rawSiteUrl.includes("://")
   ? rawSiteUrl
-  : \`https://\${rawSiteUrl}\`;
+  : "https://" + rawSiteUrl;
 
 export const SITE = {
   url: normalizedSiteUrl.replace(/\/+$/, ""),
