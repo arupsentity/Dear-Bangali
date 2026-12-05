@@ -1,5 +1,10 @@
+const rawSiteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").trim();
+const normalizedSiteUrl = /^[a-zA-Z][a-zA-Z\\d+.-]*:\\/\\//.test(rawSiteUrl)
+  ? rawSiteUrl
+  : `https://${rawSiteUrl}`;
+
 export const SITE = {
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
+  url: normalizedSiteUrl.replace(/\\/$/, ""),
   name: "Dear Bangali",
   nameBn: "ডিয়ার বাঙালি",
   tagline: "Our Roots. Our History. Our Identity.",
